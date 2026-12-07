@@ -82,6 +82,8 @@ Now we have a physical connection (Whoo-Hoo!):
 
 ![Blue LC keystones with fibre connectors seated in the patch panel][fibre-in-patch-panel]
 
+![UniFi showing STP blocking on port 26, the 1 GbE fibre link][unifi-stp-blocking]
+
 ## UniFi Saves Me From Myself
 
 There was one more brief moment of panic. The original Cat6 connection was still connected between the house and garage when I connected the new fibre link. This meant I had accidentally created two Layer 2 paths between the same switches:
@@ -135,6 +137,7 @@ I'm not touching it again :)
 - [Ideal Yellow 77 Wire and Cable Pulling Lubricant, 950ml](https://www.screwfix.ie/p/ideal-yellow-77-wire-cable-pulling-lubricant-950ml/44462) — used to pull the fibre cable through the conduit
 
 [conduit-house-side]: conduit-house-side.webp
+[unifi-stp-blocking]: unifi-stp-blocking.webp
 [conduit-in-garage]: conduit-in-garage.webp
 [fibre-pulling-sock]: fibre-pulling-sock.webp
 [fibre-in-original-gland]: fibre-in-original-gland.webp
